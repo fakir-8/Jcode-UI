@@ -1,0 +1,112 @@
+
+> jcode-web-ui@1.0.0 dev
+> next dev
+
+   ▲ Next.js 15.5.24
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.0.2:3000
+
+ ✓ Starting...
+ ✓ Ready in 1975ms
+ ○ Compiling / ...
+ ✓ Compiled / in 6.5s (677 modules)
+ HEAD / 200 in 7515ms
+ GET / 200 in 179ms
+ ○ Compiling /api/models ...
+ ✓ Compiled /api/daemon in 1843ms (693 modules)
+ GET /api/mcp 200 in 2226ms
+ GET /api/models 200 in 2248ms
+ GET /api/sessions 200 in 2328ms
+[Error: spawn jcode ENOENT] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn jcode',
+  path: 'jcode',
+  spawnargs: [Array]
+}
+ ⨯ uncaughtException: [Error: spawn jcode ENOENT] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn jcode',
+  path: 'jcode',
+  spawnargs: [Array]
+}
+ ⨯ uncaughtException:  [Error: spawn jcode ENOENT] {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'spawn jcode',
+  path: 'jcode',
+  spawnargs: [Array]
+}
+ POST /api/daemon 200 in 1191ms
+ GET / 200 in 168ms
+ POST /api/sessions 200 in 16ms
+ ✓ Compiled in 714ms (678 modules)
+ ✓ Compiled in 1442ms (760 modules)
+ ✓ Compiled in 152ms (333 modules)
+ GET / 200 in 256ms
+ ✓ Compiled /api/models in 375ms (434 modules)
+ ✓ Compiled (439 modules)
+ ⨯ Error: Cannot find module './331.js'
+Require stack:
+- /app/.next/server/webpack-runtime.js
+- /app/.next/server/app/api/mcp/route.js
+- /app/node_modules/next/dist/server/require.js
+- /app/node_modules/next/dist/server/load-components.js
+- /app/node_modules/next/dist/build/utils.js
+- /app/node_modules/next/dist/build/swc/options.js
+- /app/node_modules/next/dist/build/swc/index.js
+- /app/node_modules/next/dist/build/next-config-ts/transpile-config.js
+- /app/node_modules/next/dist/server/config.js
+- /app/node_modules/next/dist/server/next.js
+- /app/node_modules/next/dist/server/lib/start-server.js
+    at <unknown> (.next/server/app/api/mcp/route.js:1:7483)
+    at Object.<anonymous> (.next/server/app/api/mcp/route.js:1:7532) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/api/mcp'
+}
+ ⨯ Error: Cannot find module './331.js'
+Require stack:
+- /app/.next/server/webpack-runtime.js
+- /app/.next/server/app/api/mcp/route.js
+- /app/node_modules/next/dist/server/require.js
+- /app/node_modules/next/dist/server/load-components.js
+- /app/node_modules/next/dist/build/utils.js
+- /app/node_modules/next/dist/build/swc/options.js
+- /app/node_modules/next/dist/build/swc/index.js
+- /app/node_modules/next/dist/build/next-config-ts/transpile-config.js
+- /app/node_modules/next/dist/server/config.js
+- /app/node_modules/next/dist/server/next.js
+- /app/node_modules/next/dist/server/lib/start-server.js
+    at <unknown> (.next/server/app/api/models/route.js:1:7425)
+    at Object.<anonymous> (.next/server/app/api/models/route.js:1:7473) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/api/models'
+}
+ ⨯ Error: Cannot find module './331.js'
+Require stack:
+- /app/.next/server/webpack-runtime.js
+- /app/.next/server/app/api/mcp/route.js
+- /app/node_modules/next/dist/server/require.js
+- /app/node_modules/next/dist/server/load-components.js
+- /app/node_modules/next/dist/build/utils.js
+- /app/node_modules/next/dist/build/swc/options.js
+- /app/node_modules/next/dist/build/swc/index.js
+- /app/node_modules/next/dist/build/next-config-ts/transpile-config.js
+- /app/node_modules/next/dist/server/config.js
+- /app/node_modules/next/dist/server/next.js
+- /app/node_modules/next/dist/server/lib/start-server.js
+    at <unknown> (.next/server/app/api/sessions/route.js:1:8790)
+    at Object.<anonymous> (.next/server/app/api/sessions/route.js:1:8838) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array],
+  page: '/api/sessions'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /api/daemon in 4s (1109 modules)
+ POST /api/daemon 200 in 3904ms
+ GET /api/mcp 500 in 5471ms
+ GET /api/models 500 in 5471ms
+ GET /api/sessions 500 in 5476ms
